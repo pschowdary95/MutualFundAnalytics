@@ -1,0 +1,24 @@
+DATA QUALITY REPORT
+
+Files Analyzed:
+- hdfc_top100_nav.csv
+- sbi_bluechip.csv
+- icici_bluechip.csv
+- axis_bluechip.csv
+- kotak_bluechip.csv
+- nippon_largecap.csv
+
+Checks Performed:
+1. Shape of dataset
+2. Data types
+3. Missing values
+4. Duplicate records
+
+Results:
+- Missing Values: 0
+- Duplicate Records: 0
+- Data Types verified successfully
+
+Status:
+Data ingestion completed successfully.
+All datasets loaded without major issues.
